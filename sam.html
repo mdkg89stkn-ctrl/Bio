@@ -1,0 +1,198 @@
+<!-- File: /index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Minimal Bio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --bg:#ffffff;
+    --text:#111;
+    --accent:#888;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:white;
+    border-bottom:1px solid #eee;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    padding:15px;
+    gap:40px;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--text);
+    font-weight:500;
+}
+
+.hero{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    min-height:100vh;
+    justify-content:center;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    color:var(--accent);
+}
+
+.profile{
+    width:180px;
+    border-radius:50%;
+    margin-bottom:30px;
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{ transform:translateY(0px); }
+    50%{ transform:translateY(-15px); }
+    100%{ transform:translateY(0px); }
+}
+
+section{
+    padding:120px 0;
+}
+
+h2{
+    margin-bottom:20px;
+    font-weight:600;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill{
+    border:1px solid #ddd;
+    padding:8px 14px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+.contact a{
+    color:var(--text);
+    text-decoration:none;
+    border-bottom:1px solid #ccc;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#777;
+}
+
+@media (max-width:700px){
+
+.hero h1{
+    font-size:2.2rem;
+}
+
+.profile{
+    width:140px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="container hero">
+
+<img class="profile" src="sam.jpeg" alt="Profile">
+
+<h1>Samaira</h1>
+<p>Designer • Creative Thinker • Technical Artist</p>
+
+</div>
+
+<div class="container">
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am a Grade 5 student who enjoys creative activities and exploring new interests. In my free time, I like drawing and using my iPad. I also enjoy music and spending time singing, dancing, and playing the piano. I like learning new things and expressing my creativity.
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills">
+<div class="skill">Drawing</div>
+<div class="skill">Painting</div>
+<div class="skill">Gaming</div>
+<div class="skill">Singing</div>
+<div class="skill">Dancing</div>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<p class="contact">
+Email: <a href="mailto:you@email.com">samaryan2019@gmail.com</a>
+</p>
+
+</section>
+
+</div>
+
+<footer>
+© 2026 Samaira Pookunnath
+</footer>
+
+</body>
+</html>
